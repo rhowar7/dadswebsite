@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="View 118+ photos of completed home improvement projects. Bathrooms, kitchens, decks, roofing, siding, painting & more. Walter's Home Improvement." />
+  <meta name="description" content="View 100+ photos of completed home improvement projects. Bathrooms, kitchens, decks, roofing, siding, painting & more. Walter's Home Improvement." />
   <meta name="keywords" content="home improvement photos, bathroom remodel before and after, kitchen remodel, deck projects, home renovation gallery" />
   <meta property="og:title" content="Project Gallery - Walter's Home Improvement" />
-  <meta property="og:description" content="Browse 118+ photos of our completed home improvement projects across Maryland." />
+  <meta property="og:description" content="Browse 100+ photos of our completed home improvement projects across Maryland." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.waltershomeimprovement.com/gallery.html" />
   <meta property="og:image" content="https://www.waltershomeimprovement.com/images/social-share.jpg" />
@@ -16,7 +16,7 @@
   <meta property="og:site_name" content="Walter's Home Improvement" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.waltershomeimprovement.com/images/social-share.jpg" />
-  <title>Project Gallery - Walter's Home Improvement | 118+ Project Photos</title>
+  <title>Project Gallery - Walter's Home Improvement | 100+ Project Photos</title>
   <link rel="icon" type="image/jpeg" href="/images/NewLogo.jpg" />
   <link rel="canonical" href="https://www.waltershomeimprovement.com/gallery.html" />
   <link rel="stylesheet" href="styles.css" />
@@ -236,8 +236,6 @@
       <div class="gallery-item" role="button" tabindex="0" data-category="decks"><div class="gallery-img-wrap"><img src="images/470320043_604267035510443_7095239707593958810_n.jpg" alt="Gray composite deck with steps and black metal railing" width="206" height="206" decoding="async" loading="lazy" /><div class="gallery-overlay">View Photo</div></div></div>
       <div class="gallery-item" role="button" tabindex="0" data-category="bathrooms"><div class="gallery-img-wrap"><img src="images/473724762_626919813245165_9148578232732617382_n.jpg" alt="Luxury master bathroom remodel with freestanding tub and frameless glass shower" width="206" height="206" decoding="async" loading="lazy" /><div class="gallery-overlay">View Photo</div></div></div>
       <div class="gallery-item" role="button" tabindex="0" data-category="bathrooms"><div class="gallery-img-wrap"><img src="images/473724762_626919813245165_9148578232732617382_n (1).jpg" alt="Luxury master bathroom with freestanding tub and glass shower" width="160" height="160" decoding="async" loading="lazy" /><div class="gallery-overlay">View Photo</div></div></div>
-      <div class="gallery-item" role="button" tabindex="0" data-category="other"><div class="gallery-img-wrap"><img src="images/IMG_1923.jpg" alt="Home improvement project photo" width="647" height="1400" decoding="async" loading="lazy" /><div class="gallery-overlay">View Photo</div></div></div>
-      <div class="gallery-item" role="button" tabindex="0" data-category="other"><div class="gallery-img-wrap"><img src="images/IMG_1924.jpg" alt="Home improvement project photo" width="647" height="1400" decoding="async" loading="lazy" /><div class="gallery-overlay">View Photo</div></div></div>
       <div class="gallery-item" role="button" tabindex="0" data-category="bathrooms"><div class="gallery-img-wrap"><img src="images/thumbs/IMG_2031.jpg" data-full="images/IMG_2031.jpg" alt="Remodeled bathroom with marble-look floor tile, a walk-in shower behind a tiled half wall, and a white vanity" width="500" height="667" decoding="async" loading="lazy" /><div class="gallery-overlay">View Photo</div></div></div>
       <div class="gallery-item" role="button" tabindex="0" data-category="bathrooms"><div class="gallery-img-wrap"><img src="images/thumbs/IMG_2032.jpg" data-full="images/IMG_2032.jpg" alt="Marble-look tile floor running through a remodeled bathroom to a separate toilet room" width="500" height="667" decoding="async" loading="lazy" /><div class="gallery-overlay">View Photo</div></div></div>
       <div class="gallery-item" role="button" tabindex="0" data-category="bathrooms"><div class="gallery-img-wrap"><img src="images/thumbs/IMG_2033.jpg" data-full="images/IMG_2033.jpg" alt="Walk-in shower with a tiled half wall and pebble-tile floor beside the vanity" width="500" height="667" decoding="async" loading="lazy" /><div class="gallery-overlay">View Photo</div></div></div>
@@ -470,7 +468,7 @@
 
     // The homepage service cards link here as gallery.html?filter=bathrooms
     // and the like, so honour that instead of dropping the visitor into all
-    // 118 photos. Runs last, once every handler above is bound.
+    // 116 photos. Runs last, once every handler above is bound.
     const requested = new URLSearchParams(location.search).get('filter');
     if (requested && document.querySelector(`.filter-btn[data-filter="${CSS.escape(requested)}"]`)) {
       applyFilter(requested);
