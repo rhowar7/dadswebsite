@@ -114,7 +114,7 @@
               </div>
               <div class="form-group">
                 <label for="phone">Best phone number <span>*</span></label>
-                <input type="tel" id="phone" name="phone" placeholder="(443) 829-5946" required autocomplete="tel" inputmode="tel" />
+                <input type="tel" id="phone" name="phone" placeholder="(410) 555-0123" required autocomplete="tel" inputmode="tel" />
               </div>
             </div>
 
@@ -154,7 +154,7 @@
             <div class="form-group">
               <label for="description">Anything else we should know? <span class="optional">(optional)</span></label>
               <textarea id="description" name="description" placeholder="What needs doing, and roughly when you'd like it started."></textarea>
-              <p class="field-hint"><strong>Got photos?</strong> Text them to (443) 829-5946 after you send this &mdash; a picture usually tells us more than a paragraph.</p>
+              <p class="field-hint"><strong>Got photos?</strong> Text them to <a href="sms:+14438295946">(443) 829-5946</a> after you send this &mdash; a picture usually tells us more than a paragraph.</p>
             </div>
 
             <button type="submit" class="btn-submit" id="submitBtn">
@@ -163,7 +163,8 @@
 
             <p class="form-note">No obligation, no pressure. Your details are never shared or sold.</p>
             <p class="form-note" style="margin-top:0.6rem;">Would rather just talk it through?
-              <a href="tel:+14438295946" style="font-weight:700;">Call (443) 829-5946</a> — 7 days a week, 7:00 AM to 8:00 PM.</p>
+              <a href="tel:+14438295946" style="font-weight:700;">Call (443) 829-5946</a> — 7 days a week, 7:00 AM to 8:00 PM.
+              Or skip the form and <a href="sms:+14438295946" style="font-weight:700;">text photos of the job</a> to the same number.</p>
           </form>
         </div>
 
@@ -171,7 +172,7 @@
           <div style="font-size:2rem;margin-bottom:0.5rem;">✅</div>
           <strong>Thank you! Your request has been received.</strong><br>
           <span style="font-weight:400;">Walter will be in touch within one business day. If you need to reach us sooner, call <a href="tel:+14438295946" style="color:var(--navy);font-weight:600;">(443) 829-5946</a>.</span>
-          <span style="display:block;font-weight:400;margin-top:0.9rem;">Have photos of the job? Text them to <a href="tel:+14438295946" style="color:var(--navy);font-weight:600;">(443) 829-5946</a>.</span>
+          <span style="display:block;font-weight:400;margin-top:0.9rem;">Have photos of the job? Text them to <a href="sms:+14438295946" style="color:var(--navy);font-weight:600;">(443) 829-5946</a>.</span>
         </div>
       </div>
 
@@ -181,6 +182,10 @@
   <!-- Sticky Mobile Call Button -->
   <a href="tel:+14438295946" class="sticky-call-btn" title="Call us now" aria-label="Call Walter's Home Improvement">
     ☎️
+  </a>
+  <a href="sms:+14438295946" class="sticky-text-btn" aria-label="Text a photo to Walter's Home Improvement">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+    Text a photo
   </a>
 
   </main>
@@ -349,7 +354,7 @@
             <div style="font-size:2rem;margin-bottom:0.5rem;">✅</div>
             <strong>Thank you! Your estimate request has been sent.</strong><br>
             <span style="font-weight:400;">Walter will be in touch within one business day to schedule your free on-site estimate. If you'd like to reach us sooner, call <a href="tel:+14438295946" style="color:var(--navy);font-weight:600;">(443) 829-5946</a>.</span>
-            <span style="display:block;font-weight:400;margin-top:0.9rem;padding-top:0.9rem;border-top:1px solid #9ae6b4;">Have photos of the job? Text them to <a href="tel:+14438295946" style="color:var(--navy);font-weight:600;">(443) 829-5946</a> and we'll match them to your request.</span>
+            <span style="display:block;font-weight:400;margin-top:0.9rem;padding-top:0.9rem;border-top:1px solid #9ae6b4;">Have photos of the job? Text them to <a href="sms:+14438295946" style="color:var(--navy);font-weight:600;">(443) 829-5946</a> and we'll match them to your request.</span>
           `;
           successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
         })
